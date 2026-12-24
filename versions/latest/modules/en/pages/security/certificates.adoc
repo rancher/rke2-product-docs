@@ -82,7 +82,7 @@ The following certificates can be rotated: `admin`, `api-server`, `controller-ma
 [IMPORTANT]
 .Version Gate
 ====
-Prior to the January 2025 releases: v1.32.0+rke2r1, v1.31.5+rke2r1, v1.30.9+rke2r1, v1.30.13+rke2r1, the rotation of certificates must be done in the following order: etcd servers, control-plane server, agents.
+Prior to the January 2025 releases: v1.32.0+rke2r1, v1.31.5+rke2r1, v1.30.9+rke2r1, v1.29.13+rke2r1, the rotation of certificates must be done in the following order: etcd servers, control-plane server, agents.
 ====
 
 [#_certificate_authority_ca_certificates]
